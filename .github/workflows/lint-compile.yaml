@@ -10,5 +10,5 @@ on:
 
 jobs:
   lint-compile:
-    uses: Hazmi35/workflows/.github/workflows/pnpm-eslint-typescript.yaml@master
+    uses: Hazmi35/workflows/.github/workflows/pnpm-eslint-typescript.yaml@7b8dff340ec72c5eafb14f90238804e55bb0b42d # master
     secrets: inherit
